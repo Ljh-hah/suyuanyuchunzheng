@@ -1,0 +1,356 @@
+/* ===================================================================
+   自贸港跨境溯源链 · 全局主题
+   =================================================================== */
+
+:root {
+  --sy-zhuzi: #16233a;
+  --sy-cizi: #64748b;
+  --sy-qianzi: #94a3b8;
+  --sy-zhu: #007aff;
+  --sy-zhu-shen: #0063cc;
+  --sy-zhu-qian: rgba(0, 122, 255, 0.1);
+  --sy-lu: #28cd41;
+  --sy-hong: #ff3b30;
+  --sy-huang: #f5a623;
+  --sy-baise: #ffffff;
+  --sy-beijing: #f2f5fa;
+  --sy-biankuang: #e5eaf2;
+  --sy-yuanjiao: 14px;
+  --sy-yinying: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 28px rgba(15, 23, 42, 0.06);
+  --sy-tanxing-quxian: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Element Plus 主题色对齐 */
+  --el-color-primary: #007aff;
+  --el-color-primary-light-3: #4da3ff;
+  --el-color-primary-light-5: #80bdff;
+  --el-color-primary-light-7: #b3d6ff;
+  --el-color-primary-light-8: #cce3ff;
+  --el-color-primary-light-9: #e6f1ff;
+  --el-color-primary-dark-2: #0063cc;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--sy-beijing);
+  color: var(--sy-zhuzi);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+    "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0.1px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  border: 0;
+  text-align: left;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--sy-zhuzi);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--sy-zhu);
+  text-decoration: none;
+}
+
+/* ---------------- 整体布局 ---------------- */
+.sy-buju {
+  display: flex;
+  min-height: 100vh;
+  background: var(--sy-beijing);
+}
+
+.sy-cebian {
+  flex: 0 0 236px;
+  width: 236px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: radial-gradient(120% 90% at 0% 0%, #123a66 0%, #0b2440 55%, #071a30 100%);
+  box-shadow: 4px 0 24px rgba(7, 26, 48, 0.22);
+}
+
+.sy-zhuti {
+  flex: 1;
+  min-width: 0;
+  padding: 24px 28px 36px;
+}
+
+/* ---------------- 页面骨架 ---------------- */
+.sy-yemian {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sy-yemiantoubu {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sy-yemianbiaoti {
+  position: relative;
+  padding-left: 13px;
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--sy-zhuzi);
+}
+
+.sy-yemianbiaoti::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 20px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #4facfe, #007aff);
+}
+
+.sy-jianju-shang {
+  margin-top: 2px;
+}
+
+.sy-jianju-xia {
+  margin-bottom: 2px;
+}
+
+/* ---------------- 卡片与面板 ---------------- */
+.sy-kapian {
+  border: 1px solid var(--sy-biankuang);
+  border-radius: var(--sy-yuanjiao);
+  background: var(--sy-baise);
+  box-shadow: var(--sy-yinying);
+  overflow: hidden;
+}
+
+.sy-kapian .el-card__header {
+  padding: 14px 18px;
+  border-bottom: 1px solid #eef2f8;
+}
+
+.sy-kapian .el-card__body {
+  padding: 16px 18px;
+}
+
+.sy-kapian-man {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sy-kapian-man .el-card__body {
+  flex: 1;
+  min-height: 0;
+}
+
+.sy-mokuaitoubu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sy-mokuaibiaoti {
+  position: relative;
+  padding-left: 11px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sy-zhuzi);
+}
+
+.sy-mokuaibiaoti::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 14px;
+  border-radius: 3px;
+  background: var(--sy-zhu);
+}
+
+.sy-biaoge-man {
+  width: 100%;
+}
+
+/* ---------------- 文本工具类 ---------------- */
+.sy-dengkuan {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  letter-spacing: 0.2px;
+}
+
+.sy-shuzidenkuan {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.sy-cursor {
+  cursor: pointer;
+}
+
+/* ---------------- 状态呼吸灯 ---------------- */
+@keyframes sy-donghua-lu {
+  0% {
+    box-shadow: 0 0 0 0 rgba(40, 205, 65, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(40, 205, 65, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(40, 205, 65, 0);
+  }
+}
+
+@keyframes sy-donghua-hong {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(255, 59, 48, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0);
+  }
+}
+
+.sy-maichong-lu {
+  animation: sy-donghua-lu 2s var(--sy-tanxing-quxian) infinite;
+}
+
+.sy-maichong-hong {
+  animation: sy-donghua-hong 2s var(--sy-tanxing-quxian) infinite;
+}
+
+/* ---------------- Element Plus 细节统一 ---------------- */
+.el-card {
+  --el-card-border-radius: var(--sy-yuanjiao);
+}
+
+.el-alert {
+  border-radius: 10px;
+}
+
+.el-button {
+  font-weight: 500;
+}
+
+.el-table {
+  --el-table-header-bg-color: #f7f9fc;
+  --el-table-header-text-color: var(--sy-cizi);
+  --el-table-text-color: var(--sy-zhuzi);
+  --el-table-border-color: #e9eef6;
+  --el-table-row-hover-bg-color: #f5f9ff;
+  border-radius: 10px;
+}
+
+.el-table th.el-table__cell {
+  font-weight: 600;
+}
+
+.el-table .el-table__cell {
+  padding: 9px 0;
+}
+
+.el-tag {
+  border-radius: 6px;
+}
+
+.el-menu {
+  border-right: none;
+}
+
+.el-switch {
+  --el-switch-on-color: var(--sy-zhu);
+}
+
+/* ---------------- 滚动条 ---------------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9d5e6;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aebdd3;
+}
+
+/* ---------------- 响应式 ---------------- */
+@media (max-width: 1100px) {
+  .sy-zhuti {
+    padding: 20px 18px 30px;
+  }
+}
+
+@media (max-width: 860px) {
+  .sy-buju {
+    flex-direction: column;
+  }
+
+  .sy-cebian {
+    width: 100%;
+    flex: none;
+    height: auto;
+    position: static;
+  }
+
+  .sy-cebian .cebianlan {
+    height: auto;
+  }
+
+  .sy-zhuti {
+    padding: 16px 14px 26px;
+  }
+
+  .sy-yemianbiaoti {
+    font-size: 19px;
+  }
+}

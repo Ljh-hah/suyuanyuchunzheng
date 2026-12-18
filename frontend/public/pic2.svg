@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="48" viewBox="0 0 40 48" fill="none">
+  <defs>
+    <linearGradient id="sy-logo-bg" x1="4" y1="4" x2="36" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FACFE" />
+      <stop offset="1" stop-color="#007AFF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="44" rx="11" fill="url(#sy-logo-bg)" />
+  <rect x="2" y="2" width="36" height="44" rx="11" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+  <path
+    d="M20 11c6.2 3.6 9.4 8.2 9.4 13.1 0 5.4-3.5 9.8-9.4 13.2-5.9-3.4-9.4-7.8-9.4-13.2C10.6 19.2 13.8 14.6 20 11Z"
+    stroke="#FFFFFF"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <path d="M20 16.5v17" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="20" cy="25" r="2.8" fill="#FFFFFF" />
+  <path d="M14.5 30.5c2.6.4 4.2 1.6 5.5 3.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
+</svg>

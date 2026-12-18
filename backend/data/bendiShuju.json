@@ -1,0 +1,61 @@
+{
+  "miyao": {
+    "nonghu": {
+      "gongyao": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3KPL0xZOAOB6O+qGfXQc\nTjVXw36VFOeF+Q9tjzaI5cUVs22A0biRbU/O4eVf7jyo53WSY0YzwzJJX9CICZ/l\ngAjaPBhnrcdggQx3XyrQrqUmytad70Saf1JhdU0svcHQeu7GbTWFJEJgXJvUoCJq\nN7YmBZXLSh1XilYxdfq11UWWasvIuKnNFfIvdfLFy2lMFrUcddbBouXEuzBmvyFF\nfvqfXNZBXV1e8TnNxkHLV/RJlr0XF6X6SdusRQUHeoOpbB/p6/vx9WhYQIjVjVfD\n9VdslywaeINoQizpsFHl6XyGRd3MZi+uwiR9WKcVnjiRVPUZ1ADKbBvw44Chh5nv\nUwIDAQAB\n-----END PUBLIC KEY-----\n",
+      "siyao": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDco8vTFk4A4Ho7\n6oZ9dBxONVfDfpUU54X5D22PNojlxRWzbYDRuJFtT87h5V/uPKjndZJjRjPDMklf\n0IgJn+WACNo8GGetx2CBDHdfKtCupSbK1p3vRJp/UmF1TSy9wdB67sZtNYUkQmBc\nm9SgImo3tiYFlctKHVeKVjF1+rXVRZZqy8i4qc0V8i918sXLaUwWtRx11sGi5cS7\nMGa/IUV++p9c1kFdXV7xOc3GQctX9EmWvRcXpfpJ26xFBQd6g6lsH+nr+/H1aFhA\niNWNV8P1V2yXLBp4g2hCLOmwUeXpfIZF3cxmL67CJH1YpxWeOJFU9RnUAMpsG/Dj\ngKGHme9TAgMBAAECggEAB4vEHWpue4WHNSCbEz7EvbmP3q3vGlbeTS1Fgz7g1ymP\nHvEDFVrkAX7l+w5j8HemFEo5C74H9p2s8U2Q3fIRLs3es/qt60uIZANDaao0szqd\nTGr4iJeGrA2HZFCTqTUTjaU4J4jLjocTSvIz3HrZuehimi2+Dfog0CiM1UdK9p80\nAFqMW7RXV2tfF5IDjOSNwzRHNqRtFpSDOxp9Te3R913RlcgMKQEL/N7r7y7rbGP/\n0DeUMOxnnqunzadtL8aNFJR+6cNlgtdPFIPIuW2nFiDIPnwEWDy5tQtcFjqJFOjN\nzSv9W6I5oqq/aBhVCO00gT/7Ev47jHjESypsRuZCAQKBgQDt7BddB/ZgdoSp1WC1\n3Zy9h3McA1OuxTZCaFX6JG2DCA1rTNpu+G5ee33l9J+klWbt2cFkws0JUPHofhOQ\n5+b2mNRXuXtLJtBOR91S1Jv5cbvD/dO2j14stH111JV9z5jwp+UhTSFFmTlf1+Bv\nG7WfKJltYMU9d04PIlAhHa5ZUwKBgQDtZ4nyU7uI37Z8Jc8lpZC1phO9zj+qu6T1\nnd4DdBO0rIsV6tRkhR5Z5KqCkW35iJPyY2m3DvMcUIqokKIW3ogRRb+1mYVPNXIp\nC5aJnrtjvugr+qiE04timmmlXEO3QiMvNQgfPYaY+jlmsdXyXQWIfdbhfkUjz5Dc\nXM7SnJVSAQKBgFys8gzS5S19/P8KlrlAsaVB9ZybzyTsvM3xRkxBlEbOBCwfq5Y+\nPv+eqtPADc9WQtmzUJmnJ6bRWOlu8sAnFNhJf60MGvKTE+DqLVPubTMlEjat0KH0\nBoLza0tSm0h+bNyRCbeHC8bIgIjM1idxa7WrYtgwMaRXrJhIjV3Y6ejxAoGBAOud\nbfA+IAqZFRCjqbIQXs2ZdVBUaSW2s+I8+sHsqz4OXL+033SgFV5cLsoFMeONJGBV\nP+85fBim6uafHO+bjemukrTWF9NkFNgdsxsEmbBGIUC8thGVrml/HMjMCDzR+/93\nH4d51aLv/JYqe07d+Ybcda44VsBS2c+KoI2wcBYBAoGAALgGLhKrQ4xVpAIoGy4l\nGsErgjosWKqhFnz3d7syvWX9I9Xa++T3lCrLNuYYmK3pDKxvnhjt2u5MHaH8nxf3\nxdqsM/CM9PJdwhdvie0uJbDUsmr6CgkTYpi2XpjqHZba/p/t+o2f2O5nZjhG9zE3\nPPDKqZp1gnlpUvXPTBoqgtw=\n-----END PRIVATE KEY-----\n"
+    },
+    "jianyan": {
+      "gongyao": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAppszW2AIgFJDJx4LAo+L\nXrjMQUBXL6u4vqLLNYVcm1mIo3jgOydGXg+LIaC2XSVFcWXz3bZrrFrPAOAYPOfw\nqXmcaaK8g26joYrPktxQZNhuctDjFh6BzH+7IK+lGRYwpbavr9/XDadpFsH7LiNQ\n62zZ5vNOo83StVewjoimi70wJrj0B66uDfXeCLpMJM1C/YOtmwzlV4EgIv2FSpjX\n88NhM1pk9pw4TwhjZIqpyiETo9HV+1LZ1X1pVxSoBAggUNeuvk4s+0z8E/OGy0RU\nYjY53Cl+P0uLynCMx/Yo64ZBQmu+zpkoppekyh3fPxwnrLuUaZohA9dRRl25S5+l\n0wIDAQAB\n-----END PUBLIC KEY-----\n",
+      "siyao": "-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQCmmzNbYAiAUkMn\nHgsCj4teuMxBQFcvq7i+oss1hVybWYijeOA7J0ZeD4shoLZdJUVxZfPdtmusWs8A\n4Bg85/CpeZxporyDbqOhis+S3FBk2G5y0OMWHoHMf7sgr6UZFjCltq+v39cNp2kW\nwfsuI1DrbNnm806jzdK1V7COiKaLvTAmuPQHrq4N9d4IukwkzUL9g62bDOVXgSAi\n/YVKmNfzw2EzWmT2nDhPCGNkiqnKIROj0dX7UtnVfWlXFKgECCBQ166+Tiz7TPwT\n84bLRFRiNjncKX4/S4vKcIzH9ijrhkFCa77OmSiml6TKHd8/HCesu5RpmiED11FG\nXblLn6XTAgMBAAECggEAR2GxlFHF8qzMJsNhdjxoOzI0GTTm5f7ODaeUJx83eTvY\nJioQ8Gc4Z+6C7up7l9bzNM24uWKCKXtSu45H9DhvzTzUfhICcNGDfCAMJWENdNei\nIsFKulxhwmtrkmqO8vul5ioqhdECw8/ZX63G35K0BdpCVggixl3WDGpAtCDqMm4v\ndRYiUTZwitgfyRTY/oTg+Yt/hLnaRNxkLH1TWL84LfB7a0wkVk95WUS/TvLdkWvR\nfT6jWGABNl8e68Ct7oKuSS5PjewGaBqrPLzASgWjLFP4QJ5S1ZqCbOc97nR+IRZK\nxiBN/uG+sH66TdO+Y4/QD4Q265kcGY0CM7CcjuIZaQKBgQDlV3u58/8jHDq2YGek\nfHMQt8kCaFfAJRwKc/p2X1Bgmx+ummrW6oH9+kBHYhj5iEGhyKuju4Q9OS6Z8bVB\nq7Q9x84vjOCMJGAlcYX5SOiS+Yu7yL5C7gJ2HUn1QudSYHh+IJ6jNCxPaPVR3/rl\nUmuHCHF1nch7f3ODocScIIBVlwKBgQC5+OYp5mKIVYxqLJtRWfuMAiq6E0AG0jio\nFnD3gW/mAjGhQjVeO59nqfZRo6kpW4sMWruz6bqhecc6APgkWn3xsHHtShpgca2+\npxiUshGtUKQa7kePtNUT97tgOiN7qIaOcLfozQS+c9KQgUCv4ayzkzXr/0jtw7Bq\ntOIMesXRJQJ/JLreFen98qGSxaKq9qz3wLWue7Q6WYuX8hShCFQ7iz1M1anlcoYc\nS5DIuqX7Wft4h3CcDJz7kNKXpBAR93KIa1yUqQjm7Yrl2xlTW5lRpjhRKMH9trpn\nqoMGVUFhys+ofIq83WZ9sjodD//PLusETZwMj8m1UhIXbf16f4a1BwKBgBAzQ3GQ\n9TJlKWcyXZFXolcO9UPiW2h8tZzG365f4yyJMmOWzelYjklMf/2aoSjOJa281a8V\nhEF+x0EhRnx8OY5tTW9bTjLqlDUQf06suGd9p94Etc0p9onXwcXfKqoiAx6zaQHp\noikpE8WszMLFiPLXtxHI2kSEEIErIqnto//VAoGAK+DYY+2IruurQOIWQ/F1JpqV\nG3/oxAx/5lE8x5dxR9tat0o8ZIHqVr7KovCZDSDnoamj2O6LpiotxQqo7uXT9Bjg\nG8fqm5+yYDy5Nmtp+FERQz9EDqFcroaUbmbd/hPRBD83JALa5p1DufcgOyJnPg3S\nWf7v77uqpZPmx25hN9k=\n-----END PRIVATE KEY-----\n"
+    }
+  },
+  "shangpin": [
+    {
+      "id": "SPMXCYLZTPG11W",
+      "pici": "SY20261207TN3P",
+      "mingcheng": "13",
+      "pinlei": "23",
+      "pinpai": "321",
+      "guige": "123",
+      "chandi": "65",
+      "shengchanzhe": "21",
+      "shengchanRiqi": "2026-12-07",
+      "juese": "nonghu",
+      "gongyaoZhiwen": "D78666CB9CD61A54",
+      "chuangjianShijian": 1796629154472,
+      "jiaoyiHaxi": "001da843c8f5e0eb35e7ce16bc209080141f9e6c9372edf491fa90dafac17198",
+      "kuaiGaodu": 1
+    }
+  ],
+  "jilu": [
+    {
+      "id": "JLMXH5O9ZBGUHG",
+      "pici": "SY20261207TN3P",
+      "jieduan": "ZHONGZHI",
+      "jieduanMingcheng": "种植/养殖",
+      "juese": "nonghu",
+      "caozuoren": "演示农户",
+      "didian": "三亚市芒果基地",
+      "miaoshu": "果园采摘并完成农残初检",
+      "shijian": 1796882882199,
+      "jiaoyiHaxi": "00d34343908eb4916849c74686795958636c0c87eb91f20fd244e152ce1d17ee",
+      "kuaiGaodu": 2
+    }
+  ],
+  "danzheng": [
+    {
+      "id": "DZMXH5OA35OBV6",
+      "pici": "SY20261207TN3P",
+      "leixing": "检验报告",
+      "biaoti": "农残检测合格",
+      "neirong": "检测项目：毒死蜱、氯氰菊酯，结果均符合标准",
+      "banfaJigou": "海口海关技术中心",
+      "juese": "jianyan",
+      "gongyaoZhiwen": "FA4CF957BA718E81",
+      "qianshouShijian": 1796882883147,
+      "shujuZhiwen": "0003586685c30c9174632def5890ba5095fda22feafc5d8fc5c8e967820e0eb1",
+      "jiaoyiHaxi": "00675100d23800e93a72e24853a77915a677be064a71b918f99210dc2fe2bec4",
+      "kuaiGaodu": 3
+    }
+  ]
+}
